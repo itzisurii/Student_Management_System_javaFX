@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.DeleteStudent">
+   <children>
+      <AnchorPane layoutX="1.0" layoutY="1.0" prefHeight="400.0" prefWidth="600.0">
+         <children>
+            <Text fill="#0d0851" layoutX="136.0" layoutY="52.0" strokeType="OUTSIDE" strokeWidth="0.0" text="DELETE STUDENT" textAlignment="CENTER" wrappingWidth="327.13671875">
+               <font>
+                  <Font name="Berlin Sans FB Demi Bold" size="29.0" />
+               </font>
+            </Text>
+            <ImageView fitHeight="273.0" fitWidth="496.0" layoutX="53.0" layoutY="64.0" opacity="0.21">
+               <image>
+                  <Image url="@../images/iCET-logo.png" />
+               </image>
+            </ImageView>
+            <Text layoutX="50.0" layoutY="117.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Batch No         " wrappingWidth="130.13671875">
+               <font>
+                  <Font name="Arial Bold" size="18.0" />
+               </font>
+            </Text>
+            <TextField layoutX="201.0" layoutY="98.0" prefHeight="25.0" prefWidth="114.0" />
+            <Text layoutX="50.0" layoutY="152.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Name" wrappingWidth="65.13671875">
+               <font>
+                  <Font name="Arial Bold" size="18.0" />
+               </font>
+            </Text>
+            <TextField layoutX="201.0" layoutY="133.0" prefHeight="25.0" prefWidth="303.0" />
+            <Text layoutX="50.0" layoutY="187.0" strokeType="OUTSIDE" strokeWidth="0.0" text="NIC" wrappingWidth="89.13671875">
+               <font>
+                  <Font name="Arial Bold" size="18.0" />
+               </font>
+            </Text>
+            <Text layoutX="50.0" layoutY="222.0" strokeType="OUTSIDE" strokeWidth="0.0" text="PRF Marks" wrappingWidth="124.13671875">
+               <font>
+                  <Font name="Arial Bold" size="18.0" />
+               </font>
+            </Text>
+            <TextField layoutX="201.0" layoutY="168.0" prefHeight="25.0" prefWidth="169.0" />
+            <TextField layoutX="201.0" layoutY="203.0" prefHeight="25.0" prefWidth="89.0" />
+            <Button layoutX="331.0" layoutY="331.0" mnemonicParsing="false" prefHeight="33.0" prefWidth="114.0" style="-fx-background-color: #03045e;" text="DELETE STUDENT" textFill="WHITE">
+               <font>
+                  <Font name="Berlin Sans FB" size="12.0" />
+               </font>
+            </Button>
+            <Button layoutX="463.0" layoutY="331.0" mnemonicParsing="false" prefHeight="33.0" prefWidth="105.0" style="-fx-background-color: #03045e;" text="CANCEL" textFill="WHITE">
+               <font>
+                  <Font name="Berlin Sans FB" size="12.0" />
+               </font>
+            </Button>
+            <Text layoutX="50.0" layoutY="257.0" strokeType="OUTSIDE" strokeWidth="0.0" text="DBMS Marks" wrappingWidth="124.13671875">
+               <font>
+                  <Font name="Arial Bold" size="18.0" />
+               </font>
+            </Text>
+            <TextField layoutX="201.0" layoutY="238.0" prefHeight="25.0" prefWidth="79.0" />
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>
